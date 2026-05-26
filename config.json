@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggerdncrypt",
+        "uuid": 2704463,
+        "checksum": "rd25cz"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
